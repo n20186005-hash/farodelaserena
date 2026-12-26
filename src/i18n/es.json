@@ -270,7 +270,7 @@
     "siteName": "Faro Monumental de La Serena",
     "address": "Avda. Francisco de Aguirre, Avenida del Mar, La Serena, Coquimbo, Chile",
     "plusCode": "3PVG+Q7 La Serena, Chile",
-    "rights": "© 2026 Faro Monumental de La Serena — Guía de viaje independiente y sin fines de lucro. Todos los derechos reservados.",
+    "rights": "© 2026 Faro Monumental de La Serena — Guía de viaje independiente. Todos los derechos reservados.",
     "privacy": "Política de privacidad",
     "terms": "Términos del servicio",
     "cookies": "Configuración de cookies",
@@ -285,7 +285,7 @@
       { "name": "Gobierno Regional de Coquimbo", "url": "https://www.gorecoquimbo.cl/" },
       { "name": "Ministerio de las Culturas, las Artes y el Patrimonio", "url": "https://www.cultura.gob.cl/" }
     ],
-    "disclaimer": "Este es un proyecto independiente y sin fines de lucro de información para visitantes. No estamos afiliados con ningún organismo gubernamental ni institución oficial.",
+    "disclaimer": "Este es un proyecto independiente de información para visitantes. No estamos afiliados con ningún organismo gubernamental ni institución oficial.",
     "photoRights": "Derechos de imagen: la propiedad y los derechos de autor de todas las imágenes mostradas en este sitio pertenecen a sus fotógrafos originales."
   },
   "entity": {
@@ -337,7 +337,7 @@
       },
       {
         "heading": "2. Uso del servicio",
-        "content": "Este sitio web es un proyecto independiente y sin fines de lucro de información para visitantes. La información proporcionada es solo para fines informativos generales. Aceptas utilizar el sitio de manera responsable y lícita."
+        "content": "Este sitio web es un proyecto independiente de información para visitantes. La información proporcionada es solo para fines informativos generales. Aceptas utilizar el sitio de manera responsable y lícita."
       },
       {
         "heading": "3. Propiedad intelectual",
@@ -573,7 +573,7 @@
   "practicalInfo": {
     "title": "Información práctica para la visita",
     "subtitle": "Los servicios que suelen importar al visitante, descritos por tipo de establecimiento y por su cercanía al Faro.",
-    "neutralNote": "Esta guía es un proyecto ciudadano independiente y sin fines de lucro: no recomendamos ni promocionamos establecimientos concretos. Solo indicamos qué tipo de servicio encontrarás y a qué distancia aproximada, para que puedas elegir con total libertad.",
+    "neutralNote": "Esta guía es un proyecto ciudadano independiente: no recomendamos ni promocionamos establecimientos concretos. Solo indicamos qué tipo de servicio encontrarás y a qué distancia aproximada, para que puedas elegir con total libertad.",
     "whereLabel": "Dónde:",
     "items": [
       {

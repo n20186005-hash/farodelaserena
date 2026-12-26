@@ -270,7 +270,7 @@
     "siteName": "Faro Monumental de La Serena",
     "address": "Avda. Francisco de Aguirre, Avenida del Mar, La Serena, Coquimbo, Chile",
     "plusCode": "3PVG+Q7 La Serena, Chile",
-    "rights": "© 2026 Faro Monumental de La Serena — Independent, non-profit travel guide. All rights reserved.",
+    "rights": "© 2026 Faro Monumental de La Serena — Independent travel guide. All rights reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Settings",
@@ -285,7 +285,7 @@
       { "name": "Regional Government of Coquimbo", "url": "https://www.gorecoquimbo.cl/" },
       { "name": "Ministry of Cultures, Arts and Heritage", "url": "https://www.cultura.gob.cl/" }
     ],
-    "disclaimer": "This is an independent, non-profit visitor information project. We are not affiliated with any government body or official institution.",
+    "disclaimer": "This is an independent visitor information project. We are not affiliated with any government body or official institution.",
     "photoRights": "Image rights: the ownership and copyright of all images displayed on this website belong to their original photographers."
   },
   "entity": {
@@ -337,7 +337,7 @@
       },
       {
         "heading": "2. Use of Service",
-        "content": "This website is an independent, non-profit visitor information project. The information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
+        "content": "This website is an independent visitor information project. The information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
       },
       {
         "heading": "3. Intellectual Property",
@@ -573,7 +573,7 @@
   "practicalInfo": {
     "title": "Practical information for your visit",
     "subtitle": "The services visitors usually care about, described by type of establishment and by how close they are to the lighthouse.",
-    "neutralNote": "This guide is an independent, non-profit civic project: we do not recommend or promote any specific business. We only tell you what type of service you will find and roughly how far away, so you can choose freely.",
+    "neutralNote": "This guide is an independent civic project: we do not recommend or promote any specific business. We only tell you what type of service you will find and roughly how far away, so you can choose freely.",
     "whereLabel": "Where:",
     "items": [
       {
