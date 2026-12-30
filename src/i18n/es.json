@@ -307,29 +307,33 @@
   },
   "privacy": {
     "title": "Política de privacidad",
-    "lastUpdated": "Última actualización: Marzo 2026",
+    "lastUpdated": "Última actualización: diciembre de 2026",
     "sections": [
       {
         "heading": "1. Recopilación de información",
-        "content": "Por lo general, no recopilamos activamente información personal identificable de los usuarios. Cualquier información que nos proporciones mediante formularios de contacto o correos electrónicos se mantendrá estrictamente confidencial."
+        "content": "Los servidores que entregan las páginas pueden recibir tu dirección IP y datos del navegador. Este sitio no tramita reservas ni pagos."
       },
       {
         "heading": "2. Uso de la información",
-        "content": "La información que recopilamos se utiliza únicamente para ofrecer, mantener y mejorar nuestros servicios, y para comunicarnos contigo. No vendemos ni compartimos tu información personal con terceros con fines de marketing."
+        "content": "Los datos técnicos sirven para mostrar y proteger el sitio. Algunas páginas usan Google Analytics para medir las visitas."
       },
       {
         "heading": "3. Cookies y seguimiento",
-        "content": "Utilizamos cookies y tecnologías de seguimiento similares para monitorear la actividad en nuestro sitio web y almacenar cierta información. Puedes configurar tu navegador para rechazar todas las cookies o para avisarte cuando se envía una cookie."
+        "content": "La preferencia de tema puede guardarse en el almacenamiento local. Google Analytics puede usar cookies y recibir datos del navegador en otras páginas. El mapa de rutas no carga Google Analytics."
       },
       {
         "heading": "4. Seguridad de los datos",
         "content": "La seguridad de tus datos es importante para nosotros. Utilizamos medios comercialmente aceptables para proteger tus datos personales, aunque ningún método de transmisión por Internet es 100% seguro."
+      },
+      {
+        "heading": "5. Enlaces de afiliados",
+        "content": "Solo si decides abrir el enlace de Viator, tu navegador envía a Viator identificadores de afiliado y campaña en la URL, tu IP y datos del navegador. Viator puede usar cookies para atribuir reservas y tratar los datos de contacto y pago que facilites al reservar según su política de privacidad."
       }
     ]
   },
   "terms": {
     "title": "Términos del servicio",
-    "lastUpdated": "Última actualización: Marzo 2026",
+    "lastUpdated": "Última actualización: diciembre de 2026",
     "sections": [
       {
         "heading": "1. Aceptación de los términos",
@@ -341,32 +345,21 @@
       },
       {
         "heading": "3. Propiedad intelectual",
-        "content": "Todo el contenido de este sitio web, incluidos textos, imágenes y logotipos, es propiedad del titular del sitio salvo que se indique lo contrario. Queda estrictamente prohibido el uso, reproducción o distribución no autorizados."
+        "content": "Los materiales de terceros conservan sus atribuciones, licencias y restricciones de uso. Consulta los créditos y las condiciones de cada fuente antes de reutilizar contenido."
       },
       {
         "heading": "4. Limitación de responsabilidad",
         "content": "No nos hacemos responsables de ningún daño directo, indirecto, incidental o consecuente derivado del uso o la imposibilidad de usar este sitio web o la información que contiene."
+      },
+      {
+        "heading": "5. Reservas externas",
+        "content": "Esta guía independiente puede recibir una comisión por reservas a través de Viator. La excursión es opcional. Comprueba precio, disponibilidad, recogida y cancelación en Viator. La reserva y el servicio se rigen por las condiciones aplicables de Viator y del operador."
       }
     ]
   },
   "cookieSettings": {
     "title": "Configuración de cookies",
-    "description": "Gestiona tus preferencias de cookies.",
-    "essential": {
-      "title": "Cookies estrictamente necesarias",
-      "description": "Requeridas para la funcionalidad básica del sitio web.",
-      "badge": "Siempre activas"
-    },
-    "analytics": {
-      "title": "Cookies de analítica",
-      "description": "Nos ayudan a entender cómo interactúan los visitantes con el sitio."
-    },
-    "marketing": {
-      "title": "Cookies de marketing",
-      "description": "Se utilizan para rastrear a los visitantes entre sitios web."
-    },
-    "save": "Guardar preferencias",
-    "saved": "¡Preferencias guardadas!"
+    "description": "Para bloquear o borrar cookies y datos del sitio, usa los ajustes de privacidad de tu navegador. Esta página no guarda preferencias ni controla las cookies de Viator."
   },
   "faq": {
     "title": "Preguntas frecuentes",

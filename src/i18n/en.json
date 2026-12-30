@@ -307,29 +307,33 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: March 2026",
+    "lastUpdated": "Last updated: December 2026",
     "sections": [
       {
         "heading": "1. Information Collection",
-        "content": "We generally do not actively collect personally identifiable information from users. Any information provided by you through contact forms or emails will be kept strictly confidential."
+        "content": "Servers delivering these pages may receive your IP address and browser details. This guide does not process bookings or payments."
       },
       {
         "heading": "2. Use of Information",
-        "content": "The information we collect is used solely to provide, maintain, and improve our services, and to communicate with you. We do not sell or share your personal information with third parties for marketing purposes."
+        "content": "Technical data helps deliver and protect the site. Some pages use Google Analytics to measure visits."
       },
       {
         "heading": "3. Cookies and Tracking",
-        "content": "We use cookies and similar tracking technologies to track the activity on our website and hold certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent."
+        "content": "Your theme preference may be stored locally. Google Analytics may use cookies and receive browser data on other pages. The travel map does not load Google Analytics."
       },
       {
         "heading": "4. Data Security",
         "content": "The security of your data is important to us. We use commercially acceptable means to protect your Personal Data, though no method of transmission over the Internet is 100% secure."
+      },
+      {
+        "heading": "5. Affiliate links",
+        "content": "If you choose to open the Viator link, your browser sends Viator the affiliate and campaign identifiers in the URL, your IP address and browser details. Viator may use cookies to attribute bookings and process contact and payment details you provide when booking under its privacy policy."
       }
     ]
   },
   "terms": {
     "title": "Terms of Service",
-    "lastUpdated": "Last updated: March 2026",
+    "lastUpdated": "Last updated: December 2026",
     "sections": [
       {
         "heading": "1. Acceptance of Terms",
@@ -341,32 +345,21 @@
       },
       {
         "heading": "3. Intellectual Property",
-        "content": "All content on this website, including texts, images, and logos, is the property of the website owner unless otherwise stated. Unauthorized use, reproduction, or distribution is strictly prohibited."
+        "content": "Third-party materials retain their respective credits, licences and usage restrictions. Check the credits and source terms before reusing content."
       },
       {
         "heading": "4. Limitation of Liability",
         "content": "We shall not be held liable for any direct, indirect, incidental, or consequential damages resulting from the use or inability to use this website or the information contained herein."
+      },
+      {
+        "heading": "5. External bookings",
+        "content": "This independent guide may earn a commission on Viator bookings. The tour is optional. Check pricing, availability, pickup and cancellation on Viator. Viator’s and the operator’s applicable terms govern the booking and tour."
       }
     ]
   },
   "cookieSettings": {
     "title": "Cookie Settings",
-    "description": "Manage your cookie preferences.",
-    "essential": {
-      "title": "Strictly Necessary Cookies",
-      "description": "Required for basic website functionality.",
-      "badge": "Always active"
-    },
-    "analytics": {
-      "title": "Analytics Cookies",
-      "description": "Help us understand how visitors interact with the site."
-    },
-    "marketing": {
-      "title": "Marketing Cookies",
-      "description": "Used to track visitors across websites."
-    },
-    "save": "Save Preferences",
-    "saved": "Preferences saved!"
+    "description": "Use your browser’s privacy settings to block or clear cookies and site data. This page does not save preferences or control Viator cookies."
   },
   "faq": {
     "title": "Frequently Asked Questions",

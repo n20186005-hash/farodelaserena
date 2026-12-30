@@ -307,29 +307,33 @@
   },
   "privacy": {
     "title": "隐私政策",
-    "lastUpdated": "最后更新：2026 年 3 月",
+    "lastUpdated": "最后更新：2026 年 12 月",
     "sections": [
       {
         "heading": "1. 信息收集",
-        "content": "我们通常不会主动收集用户的个人身份信息。您通过联系表单或电子邮件提供的任何信息都将严格保密。"
+        "content": "提供网页的服务器可能收到你的 IP 地址和浏览器信息。本站不处理预订或付款。"
       },
       {
         "heading": "2. 信息使用",
-        "content": "我们收集的信息仅用于提供、维护和改进我们的服务，并与您沟通。我们不会出于营销目的将您的个人信息出售或分享给第三方。"
+        "content": "技术数据用于展示和保护网站。部分页面通过 Google Analytics 统计访问情况。"
       },
       {
         "heading": "3. Cookie 与追踪",
-        "content": "我们使用 Cookie 及类似的追踪技术来记录网站上的活动并保存某些信息。您可以指示浏览器拒绝所有 Cookie，或在发送 Cookie 时发出提醒。"
+        "content": "网站可能在浏览器本地保存主题偏好。其他页面上的 Google Analytics 可能使用 Cookie 并接收浏览器信息。旅游地图页不加载 Google Analytics。"
       },
       {
         "heading": "4. 数据安全",
         "content": "您的数据安全对我们很重要。我们采用商业上可接受的措施来保护您的个人数据，尽管任何通过互联网传输的方式都无法做到 100% 安全。"
+      },
+      {
+        "heading": "5. 联盟链接",
+        "content": "当你主动打开 Viator 链接时，浏览器会向 Viator 发送网址中的联盟和推广活动标识、IP 地址及浏览器信息。Viator 可能使用 Cookie 识别订单来源，并按其隐私政策处理你预订时提供的联系方式和支付信息。"
       }
     ]
   },
   "terms": {
     "title": "服务条款",
-    "lastUpdated": "最后更新：2026 年 3 月",
+    "lastUpdated": "最后更新：2026 年 12 月",
     "sections": [
       {
         "heading": "1. 条款接受",
@@ -341,32 +345,21 @@
       },
       {
         "heading": "3. 知识产权",
-        "content": "本网站上的所有内容，包括文本、图像和徽标，除非另有说明，均为网站所有者财产。严禁未经授权的使用、复制或分发。"
+        "content": "第三方材料保留各自的署名、许可及使用限制。再次使用前，请查阅原有署名和来源方的使用条款。"
       },
       {
         "heading": "4. 责任限制",
         "content": "对于因使用或无法使用本网站或其中包含的信息而导致的任何直接、间接、附带或后果性损害，我们不承担任何责任。"
+      },
+      {
+        "heading": "5. 外部预订",
+        "content": "本站是独立旅行指南，可能从 Viator 预订中获得佣金。跟团完全自愿。请在 Viator 核对价格、余位、接送及取消条件。预订及行程适用 Viator 和运营商的相关条款。"
       }
     ]
   },
   "cookieSettings": {
     "title": "Cookie 设置",
-    "description": "管理您的 Cookie 偏好。",
-    "essential": {
-      "title": "严格必要的 Cookie",
-      "description": "网站基本功能所需。",
-      "badge": "始终活跃"
-    },
-    "analytics": {
-      "title": "分析 Cookie",
-      "description": "帮助我们了解访客如何与网站互动。"
-    },
-    "marketing": {
-      "title": "营销 Cookie",
-      "description": "用于跨网站追踪访客。"
-    },
-    "save": "保存偏好",
-    "saved": "偏好已保存！"
+    "description": "请通过浏览器的隐私设置阻止或清除 Cookie 和网站数据。本页不保存偏好，也无法控制 Viator 的 Cookie。"
   },
   "faq": {
     "title": "常见问题",

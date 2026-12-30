@@ -12,6 +12,37 @@ export function getStaticPaths() {
 const lang = getLangFromUrl(Astro.url);
 const copy = getRouteMapCopy(Astro.url);
 const weather = forecastCopy[lang as keyof typeof forecastCopy];
+const tourUrl = 'https://www.viator.com/tours/La-Serena/Full-Day-History-and-Flavors-Tour-in-the-Elqui-Valley/d4504-55964P2?pid=P00339361&mcid=42383&medium=link&campaign=farodelaserena';
+const tours = {
+  "es": [
+    "Excursión guiada de pago al Valle de Elqui",
+    "Puedes recorrer la Ruta 41 por tu cuenta y visitar las plazas públicas gratis. Si prefieres dejar el auto, Ecoturismo La Serena Spa ofrece otra ruta de 7 a 9 horas, con salida y regreso a La Serena. No incluye la entrada al Faro.",
+    "El recorrido previsto pasa por el embalse Puclaro, Capel u otra pisquera, Paihuano, Cavas del Valle, Pisco Elqui y Monte Grande. Antes de volver, hay unos 30 minutos en Vicuña. Las paradas dependen de los horarios de apertura. No cuentes con visitar Algarrobito, El Molle, la plaza o el museo de Gabriela Mistral en Vicuña.",
+    "Incluye transporte, almuerzo, entradas a las pisqueras indicadas y degustación solo para adultos. Las propinas van aparte. La salida requiere al menos cuatro personas. La guía es principalmente en español. La opción en inglés requiere dos personas como mínimo y solo traduce los puntos principales.",
+    "Confirma el día anterior si tu dirección está dentro de la zona de recogida o si debes reunirte en Francisco de Aguirre 76. No hay acceso para sillas de ruedas ni traslado desde cruceros.",
+    "Ver precios en Viator",
+    "Enlace de afiliado. Si reservas en Viator, podemos recibir una comisión."
+  ],
+  "en": [
+    "Optional paid day tour of the Elqui Valley",
+    "You can follow Route 41 independently and visit public squares for free. If you’d prefer to leave the driving to someone else, Ecoturismo La Serena Spa runs a different 7–9 hour tour from La Serena and back. Lighthouse admission is not included.",
+    "The planned stops are Puclaro Reservoir, Capel or another pisco distillery, Paihuano, Cavas del Valle, Pisco Elqui and Monte Grande, then about 30 minutes in Vicuña before returning. Stops depend on what’s open. Don’t count on visiting Algarrobito, El Molle or Vicuña’s Gabriela Mistral square or museum.",
+    "Transport, lunch, listed distillery admissions and an adults-only tasting are included. Tips are extra. The tour needs at least four people and runs mainly in Spanish. The English option requires at least two people and covers highlights only.",
+    "Confirm the day before whether your address is in the pickup area or you should meet at Francisco de Aguirre 76. The tour is not wheelchair accessible and offers no cruise transfers.",
+    "Check prices on Viator",
+    "Affiliate link. We may earn a commission if you book through Viator."
+  ],
+  "zh": [
+    "另一种走法：埃尔基谷付费一日游",
+    "你可以自行沿 41 号公路游览，公共广场免费开放。如果不想自己开车，可选 Ecoturismo La Serena Spa 的导览团。从拉塞雷纳出发并返回，全程约 7–9 小时，沿途停靠点与上方自助路线不同，不含灯塔门票。",
+    "计划依次游览普克拉罗水库（Embalse Puclaro）、Capel 或其他皮斯科酒厂、Paihuano、Cavas del Valle、Pisco Elqui 和 Monte Grande，返程前在比库尼亚（Vicuña）停留约 30 分钟。实际停靠视当天开放情况而定，不保证游览 Algarrobito、El Molle 或比库尼亚的米斯特拉尔广场及博物馆。",
+    "费用含交通、午餐、行程所列酒厂门票和仅限成人的品酒活动，小费另计。至少 4 人成团，主要用西班牙语讲解。英语选项至少需 2 人，只翻译重点内容。",
+    "请在出发前一天确认接送地址是否在范围内，或是否需到 Francisco de Aguirre 76 集合。行程不适合轮椅通行，不提供邮轮接驳。",
+    "在 Viator 查看价格",
+    "这是联盟链接。通过该链接预订，本站可能获得佣金。"
+  ]
+};
+const [tourTitle, choice, itinerary, inclusions, pickup, action, disclosure] = tours[lang as keyof typeof tours];
 const base = `/${lang}/`;
 const existingGuides = ['historia/', 'como-llegar/', 'horarios-y-entrada/', '#weather'];
 ---
@@ -72,6 +103,17 @@ const existingGuides = ['historia/', 'como-llegar/', 'horarios-y-entrada/', '#we
               ))}
             </ol>
             <p>{details.planning}</p>
+            {route.id === 'valley' && (
+              <aside class="elqui" aria-labelledby="elqui-tour">
+                <h4 id="elqui-tour">{tourTitle}</h4>
+                <p>{choice}</p>
+                <p>{itinerary}</p>
+                <p>{inclusions}</p>
+                <p>{pickup}</p>
+                <a class="tour-link" href={tourUrl} rel="sponsored noopener noreferrer" aria-describedby="elqui-disclosure">{action}</a>
+                <p id="elqui-disclosure">{disclosure}</p>
+              </aside>
+            )}
             {route.id === 'coast' && (
               <ul class="link-list">
                 {existingGuides.slice(0, 3).map((path, i) => (
@@ -138,6 +180,34 @@ const existingGuides = ['historia/', 'como-llegar/', 'horarios-y-entrada/', '#we
     outline: 2px solid currentColor;
     outline-offset: 3px;
     border-radius: 2px;
+  }
+  .elqui {
+    margin-block: 1.25rem;
+    padding-block: 1rem;
+    border-block: 1px solid var(--border-color);
+  }
+  .guide a.tour-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 64px;
+    margin-top: 1rem;
+    padding: 8px 12px;
+    background: #075451;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    border-radius: 0.75rem;
+    text-decoration: none;
+  }
+  .guide a.tour-link:hover { background: #043d3a; }
+  .guide a.tour-link:focus-visible { outline: 3px solid var(--text-primary); }
+  @media (min-width: 40rem) {
+    .guide a.tour-link { width: 320px; }
   }
   .intro {
     margin-bottom: 1.75rem;
