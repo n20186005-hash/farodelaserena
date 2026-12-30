@@ -1,0 +1,247 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import RouteMap from '../../components/RouteMap.astro';
+import { getRouteMapCopy, routes, routeMapSlug, sources } from '../../config/route-map';
+import { getLangFromUrl, languagesList } from '../../i18n/ui';
+import { forecastUrl, marineUrl, forecastCopy } from '../../lib/weather';
+
+export function getStaticPaths() {
+  return languagesList.map((lang) => ({ params: { lang } }));
+}
+
+const lang = getLangFromUrl(Astro.url);
+const copy = getRouteMapCopy(Astro.url);
+const weather = forecastCopy[lang as keyof typeof forecastCopy];
+const base = `/${lang}/`;
+const existingGuides = ['historia/', 'como-llegar/', 'horarios-y-entrada/', '#weather'];
+---
+
+<BaseLayout title={copy.title} description={copy.description} path={routeMapSlug} analytics={false}>
+  <article class="guide mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12">
+    <header class="intro">
+      <h1 class="text-3xl sm:text-5xl font-semibold">{copy.title}</h1>
+      <p>{copy.intro}</p>
+    </header>
+
+    <section class="map-panel" aria-labelledby="stop-index">
+      <figure>
+        <RouteMap />
+        <figcaption>{copy.map.caption}</figcaption>
+      </figure>
+      <div class="stop-index">
+        <h2 id="stop-index">{copy.map.index}</h2>
+        {routes.map((route, index) => (
+          <div>
+            <h3>
+              <a class="route-jump" href={`#${route.id}`}>
+                <span class="route-swatch" style={`--route-color:${route.color}`} aria-hidden="true"></span>
+                {copy.routes[index].title}
+              </a>
+            </h3>
+            <ol class="stop-list" start={route.stops[0].number}>
+              {route.stops.map((stop) => (
+                <li>
+                  <a href={`#${stop.id}`}>
+                    {lang === 'zh' ? (
+                      <>{stop.zh}<br /><span lang="es">{stop.name}</span></>
+                    ) : <span lang="es">{stop.name}</span>}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="block-section">
+      <h2>{copy.headings.routes}</h2>
+      {routes.map((route, index) => {
+        const details = copy.routes[index];
+        return (
+          <section class="route-card" id={route.id}>
+            <h3>{details.title}</h3>
+            <p><strong>{details.duration}</strong></p>
+            <p>{details.description}</p>
+            <ol class="route-stops" start={route.stops[0].number}>
+              {route.stops.map((stop, stopIndex) => (
+                <li id={stop.id}>
+                  <h4>{lang === 'zh' ? stop.zh : <span lang="es">{stop.name}</span>}</h4>
+                  <p>{details.stops[stopIndex]}</p>
+                </li>
+              ))}
+            </ol>
+            <p>{details.planning}</p>
+            {route.id === 'coast' && (
+              <ul class="link-list">
+                {existingGuides.slice(0, 3).map((path, i) => (
+                  <li><a href={base + path}>{copy.links[i]}</a></li>
+                ))}
+              </ul>
+            )}
+            <div class="references">
+              <h4>{copy.headings.sources}</h4>
+              <ul class="link-list">
+                {route.sources.map((key) => {
+                  const [label, href] = sources[key];
+                  return <li><a href={href} rel="noreferrer" lang={key === 'garden' ? undefined : 'es'}>{label}</a></li>;
+                })}
+              </ul>
+            </div>
+          </section>
+        );
+      })}
+    </section>
+
+    <section class="block-section">
+      <h2>{copy.headings.tips}</h2>
+      {copy.tips.map(([title, body]) => (
+        <div class="tip">
+          <h3>{title}</h3>
+          <p>{body}</p>
+        </div>
+      ))}
+      <ul class="link-list">
+        <li><a href={forecastUrl} rel="noreferrer">{weather.forecast}</a></li>
+        <li><a href={marineUrl} rel="noreferrer">{weather.marine}</a></li>
+        <li><a href={base + existingGuides[3]}>{copy.links[3]}</a></li>
+        {[sources.immigration, sources.emergency].map(([label, href]) => (
+          <li><a href={href} rel="noreferrer" lang="es">{label}</a></li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="block-section">
+      <h2>{copy.headings.faq}</h2>
+      {copy.faq.map(([question, answer]) => (
+        <div class="tip">
+          <h3>{question}</h3>
+          <p>{answer}</p>
+        </div>
+      ))}
+    </section>
+  </article>
+</BaseLayout>
+
+<style>
+  .guide {
+    font-size: 1rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+  .guide a {
+    color: var(--text-primary);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .guide a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  .intro {
+    margin-bottom: 1.75rem;
+  }
+  .intro h1 {
+    line-height: 1.12;
+    max-width: 19ch;
+  }
+  .intro p {
+    max-width: 70ch;
+    margin-top: 1rem;
+  }
+  .map-panel,
+  .route-card {
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    background: var(--card-bg);
+  }
+  .map-panel {
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+    padding: 0.875rem;
+  }
+  figure,
+  .stop-index {
+    min-width: 0;
+  }
+  figcaption {
+    margin: 0.75rem auto 0;
+    max-width: 38ch;
+    color: var(--text-secondary);
+  }
+  h2 {
+    font-size: 1.65rem;
+    line-height: 1.25;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+  }
+  h3 {
+    font-size: 1.2rem;
+    line-height: 1.4;
+    font-weight: 700;
+  }
+  h4 {
+    font-weight: 700;
+    font-family: inherit;
+  }
+  .route-jump {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 48px;
+  }
+  .route-swatch {
+    width: 1.4rem;
+    flex: none;
+    border-top: 4px dashed var(--route-color);
+  }
+  .stop-list,
+  .route-stops {
+    list-style: decimal;
+    padding-inline-start: 1.8rem;
+  }
+  .stop-list {
+    font-size: max(16px, 1rem);
+    line-height: 1.35;
+    margin-block: 0 0.4rem;
+  }
+  .stop-list a {
+    display: inline-block;
+    padding-block: 0.3rem;
+  }
+  .block-section {
+    margin-top: 2.5rem;
+  }
+  .route-card {
+    padding: clamp(1rem, 4vw, 1.75rem);
+    margin-top: 1.25rem;
+  }
+  .route-card,
+  .route-stops li {
+    scroll-margin-top: 5rem;
+  }
+  .route-card p,
+  .route-stops,
+  .route-stops li,
+  .references,
+  .tip,
+  .link-list {
+    margin-top: 0.65rem;
+  }
+  .link-list {
+    list-style: disc;
+    padding-inline-start: 1.4rem;
+  }
+  .link-list li + li {
+    margin-top: 0.35rem;
+  }
+  @media (min-width: 48rem) {
+    .map-panel {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 1.75rem;
+      padding: 1.5rem;
+    }
+  }
+</style>

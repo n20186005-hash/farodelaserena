@@ -114,6 +114,34 @@
   </url>
 
   <url>
+    <loc>https://farodelaserena.com/es/la-serena-travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://farodelaserena.com/es/la-serena-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://farodelaserena.com/en/la-serena-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://farodelaserena.com/zh/la-serena-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://farodelaserena.com/es/la-serena-travel-map/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://farodelaserena.com/en/la-serena-travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://farodelaserena.com/es/la-serena-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://farodelaserena.com/en/la-serena-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://farodelaserena.com/zh/la-serena-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://farodelaserena.com/es/la-serena-travel-map/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://farodelaserena.com/zh/la-serena-travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://farodelaserena.com/es/la-serena-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://farodelaserena.com/en/la-serena-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://farodelaserena.com/zh/la-serena-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://farodelaserena.com/es/la-serena-travel-map/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
     <loc>https://farodelaserena.com/es/privacy-policy/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

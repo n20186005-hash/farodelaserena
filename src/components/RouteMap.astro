@@ -1,0 +1,66 @@
+---
+import { routes, getRouteMapCopy } from '../config/route-map';
+
+const { map } = getRouteMapCopy(Astro.url);
+---
+
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="556" viewBox="0 0 420 556"
+  role="img" aria-labelledby="route-map-title route-map-description">
+  <title id="route-map-title">{map.title}</title>
+  <desc id="route-map-description">{map.description}</desc>
+  <rect x="1" y="1" width="418" height="554" rx="17" fill="#f8efdb" stroke="#d0b991" />
+  <path d="M18 2H107C111 40 87 62 89 96s31 63 22 98c-7 35-20 83-20 117s-4 65 10 92l-99 27V18A16 16 0 0 1 18 2Z" fill="#d0e7e7" />
+  <path d="M107 2C111 40 87 62 89 96s31 63 22 98c-7 35-20 83-20 117s-4 65 10 92"
+    fill="none" stroke="#649b9c" stroke-width="3" />
+  <path d="M30 104q9-7 18 0t18 0m-42 26q9-7 18 0t18 0m-28 186q9-7 18 0t18 0m-38 38q9-7 18 0t18 0m-41 21q9-7 18 0t18 0"
+    fill="none" stroke="#82b5b8" stroke-width="2" stroke-linecap="round" />
+  <path d="M92 83q9-33 38-27l17 15-11 29-30 6Z" fill="#bad0a5" />
+  <path d="M112 195c25-2 29-14 48-10 30 7 53 10 75-2s56-2 86-18 66-1 90-13"
+    fill="none" stroke="#76aeb4" stroke-width="6" stroke-linecap="round" />
+  <path d="M220 137q29-43 54-31t42-7m-96 52q31-30 49-25m49-53q22-26 45-13m-63 84q26-30 60-26t44 12"
+    fill="none" stroke="#d9c49b" stroke-width="2" stroke-linecap="round" />
+  <path d="M155 253h30m222 76c-4 25-16 43-35 58l-25 22"
+    fill="none" stroke="#bfab88" stroke-dasharray="3 5" stroke-width="2" />
+  <rect x="184" y="221" width="220" height="177" rx="12" fill="#fff7e5" stroke="#ccb790" stroke-width="2" />
+  <path d="M202 266h188m-188 31h188m-188 28h188m-181 32h174m-147-99v121m29-121v122m47-121v122m38-121v122m32-120v122"
+    fill="none" stroke="#e1ceb0" stroke-width="2" />
+  <rect x="19" y="414" width="382" height="123" rx="12" fill="#fcf1d4" stroke="#ccb790" stroke-width="2" />
+  <path d="M30 485q31-36 56-17t37 5 39-8 43 1 58 5 49-3 54-2 24-9m-352 52q26-16 56-8t40 13 50 0 42 2 53-2 48 0 45-4"
+    fill="none" stroke="#dbc69a" stroke-width="2" stroke-linecap="round" />
+  <path d="M31 285h46l-7-6h-5v-33h-6v-8h-6v8h-7v33h-8Z" fill="#f7f0de" stroke="#65443a" stroke-width="2" stroke-linejoin="round" />
+  <path d="M45 267h19m-19-10h19m-12 22v-7h6v7" fill="none" stroke="#a86049" stroke-width="2" />
+  <path d="M374 92V41m0 0-7 15m7-15 7 15" fill="none" stroke="#354943" stroke-width="2" stroke-linecap="round" />
+  <g fill="#354943" font-family="system-ui, sans-serif" font-size="16" font-weight="700">
+    <text x="374" y="34" text-anchor="middle">{map.north}</text>
+    <text transform="translate(33 220) rotate(-90)" text-anchor="middle" font-size="15">{map.ocean}</text>
+    <text x="201" y="248">{map.centre}</text>
+    <text x="37" y="444">{map.valley}</text>
+    <text x="35" y="526" font-size="13" lang="es">La Serena</text>
+  </g>
+  {routes.map((route) => (
+    <g>
+      <polyline points={route.via ?? route.stops.map(({x, y}) => `${x},${y}`).join(' ')}
+        fill="none" stroke="#fff7e5" stroke-width="8" stroke-linejoin="round" />
+      <polyline points={route.via ?? route.stops.map(({x, y}) => `${x},${y}`).join(' ')}
+        fill="none" stroke={route.color} stroke-width="4" stroke-dasharray={route.dash}
+        stroke-linecap="round" stroke-linejoin="round" />
+      {route.stops.map((stop) => (
+        <g>
+          <circle cx={stop.x} cy={stop.y} r="13" fill={route.color} stroke="#fff7e5" stroke-width="2" />
+          <text x={stop.x} y={stop.y} dominant-baseline="central" text-anchor="middle"
+            fill="#fff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">{stop.number}</text>
+        </g>
+      ))}
+    </g>
+  ))}
+</svg>
+
+<style>
+  svg {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin-inline: auto;
+  }
+</style>

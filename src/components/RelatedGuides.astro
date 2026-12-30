@@ -1,8 +1,10 @@
 ---
 import { getI18n } from '../i18n/ui';
+import { getRouteMapCopy, routeMapSlug } from '../config/route-map';
 const { lang, messages } = getI18n(Astro.url);
 const t = messages.topics;
 const base = `/${lang}/`;
+const routeMapLink = getRouteMapCopy(Astro.url).nav;
 const pages = [
   { slug: 'como-llegar', title: t.comoLlegar.title },
   { slug: 'historia', title: t.historia.title },
@@ -21,5 +23,8 @@ const pages = [
         </a>
       ))}
     </div>
+    <a href={`${base}${routeMapSlug}/`} class="mt-3 inline-flex min-h-12 items-center font-semibold underline underline-offset-4" style="color: var(--text-primary);">
+      {routeMapLink}
+    </a>
   </div>
 </section>
