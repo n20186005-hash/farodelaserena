@@ -157,32 +157,32 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://farodelaserena.com/es/terms/</loc>
+    <loc>https://farodelaserena.com/es/terms-of-service/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://farodelaserena.com/en/terms/</loc>
+    <loc>https://farodelaserena.com/en/terms-of-service/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://farodelaserena.com/zh/terms/</loc>
+    <loc>https://farodelaserena.com/zh/terms-of-service/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://farodelaserena.com/es/cookie-policy/</loc>
+    <loc>https://farodelaserena.com/es/cookie-settings/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://farodelaserena.com/en/cookie-policy/</loc>
+    <loc>https://farodelaserena.com/en/cookie-settings/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://farodelaserena.com/zh/cookie-policy/</loc>
+    <loc>https://farodelaserena.com/zh/cookie-settings/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
